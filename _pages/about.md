@@ -1,13 +1,14 @@
 ---
 permalink: /
-title: "About Me"
+title: "Shirui Wei"
+description: "Shirui Wei (韦诗睿) is a PhD student in astronomy at NAOC, working on multimodal machine learning for galaxy physical properties, photometric redshifts, and DESI Legacy Imaging Surveys."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a first-year PhD student in Astronomical Techniques and Methodology at the [National Astronomical Observatories, Chinese Academy of Sciences (NAOC)](http://english.nao.cas.cn/), supervised by Prof. Chenzhou Cui and Dr. Changhua Li.
+I am Shirui Wei (韦诗睿), a first-year PhD student in Astronomical Techniques and Methodology at the [National Astronomical Observatories, Chinese Academy of Sciences (NAOC)](http://english.nao.cas.cn/), supervised by Prof. Chenzhou Cui and Dr. Changhua Li.
 
 My research centers on developing machine learning–based methods for extracting galaxy physical properties from large-scale survey data. I am particularly interested in multimodal approaches that integrate imaging and spectroscopic information to improve parameter inference and enable the construction of value-added catalogs for next-generation surveys, including DESI, CSST, and Euclid.
 

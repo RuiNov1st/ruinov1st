@@ -146,9 +146,13 @@ og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Person # Person or Organization (defaults to Person)
+  name                   : "Shirui Wei" # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://ruinov1st.github.io"
+    - "https://github.com/ruinov1st"
+    - "https://orcid.org/0009-0005-3959-6547"
+    - "https://ui.adsabs.harvard.edu/public-libraries/YR2nZ8spSfG8HEFfSGGmqg"
 
 
 # Analytics
