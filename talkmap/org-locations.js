@@ -1,22 +1,17 @@
 var addressPoints = [
   [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.4893335,
-    -0.14405508452768728
+    "Large-scale Measurements of Galaxy Physical Properties Using Multimodal Data<br />CSST 2026 Annual Scientific Conference; Kashi, Xinjiang, China",
+    39.4665981,
+    75.9900135
   ],
   [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
+    "In Here: Dwarf Galaxies in the OutThere Survey<br />MPIA Galaxy Coffee; MPIA, Heidelberg, Germany",
+    49.3966152,
+    8.7234249
   ],
   [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536909,
-    -118.242766
-  ],
-  [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7792588,
-    -122.4193286
+    "Photometric redshift estimation for emission line galaxies by Multi-modal Algorithm<br />2025 ANNUAL MEETING OF THE CHINESE ASTRONOMICAL SOCIETY; Xiamen, Fujian, China",
+    24.4801069,
+    118.0853479
   ]
 ];
