@@ -1,7 +1,10 @@
 {% include base_path %}
 
 <article class="publication-card" itemscope itemtype="http://schema.org/ScholarlyArticle">
-  <p class="publication-card__citation" itemprop="citation">{{ post.citation }}</p>
+  {% assign highlighted_citation = post.citation
+    | replace: "Shirui Wei", "<strong>Shirui Wei</strong>"
+    | replace: "Wei, Shirui", "<strong>Wei, Shirui</strong>" %}
+  <p class="publication-card__citation" itemprop="citation">{{ highlighted_citation }}</p>
 
   <div class="publication-card__links">
     {% if post.paperurl %}
